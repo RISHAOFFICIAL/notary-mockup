@@ -37,6 +37,10 @@ footer{background:var(--deep);color:#cfc8ee;padding:36px 0}footer b{color:#fff}
 body{font-size:16px}section{background:#fff;color:#241f3a}section.alt{background:#f7f5ff}
 .step h3,.step p{color:#241f3a}.step p{color:#5d5878}
 @media(max-width:700px){h1{font-size:36px}h2{font-size:28px}.lede{font-size:17px}.brand{font-size:24px}nav{font-size:15px;gap:16px}.btn{display:block;text-align:center;margin:14px 0 0}.badge{font-size:13px}}
+
+.hero{isolation:isolate}.hero img.bg{z-index:-2}.hero:before{z-index:-1}
+section,footer{position:relative;z-index:1}
+@media(max-width:700px){nav{flex-wrap:nowrap;overflow-x:auto;white-space:nowrap;gap:16px;font-size:14px}.brand{font-size:24px}.hero{padding:48px 0}}
 </style></head><body>
 <header><div class="wrap"><div class="brand">Notary <span>Unlimited</span> LLC</div>
 <nav aria-label="Main"><a href="#services">Services</a><a href="#documents">Documents</a><a href="#how">How it works</a><a href="#online">Online notary</a><a href="#faq">FAQ</a><a href="#contact">Book</a></nav></div></header>
